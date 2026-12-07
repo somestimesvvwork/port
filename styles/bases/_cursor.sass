@@ -1,0 +1,28 @@
+@use '../helpers/variables' as *
+
+// cursor custom só no estado default — links, resize etc. mantêm o cursor nativo
+html
+    cursor: $cursor-url $cursor-hotspot-x $cursor-hotspot-y, auto
+
+// enquanto o cursor gigante está na tela, ele "é" o cursor
+html.idle-cursor--giant,
+html.idle-cursor--giant *
+    cursor: none !important
+
+.idle-cursor
+    position: fixed
+    inset: 0
+    pointer-events: none
+    z-index: $cursor-layer
+    overflow: hidden
+    transition: opacity 0.2s ease
+
+    &.is__leaving
+        opacity: 0
+
+.idle-cursor__item
+    position: absolute
+    max-width: none
+    border-radius: 0
+    user-select: none
+    -webkit-user-drag: none

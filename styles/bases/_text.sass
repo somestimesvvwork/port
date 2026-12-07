@@ -1,0 +1,17 @@
+@use '../helpers/variables' as *
+
+a
+    color: $link-color
+    &:hover
+        color: $link-hover-color
+
+span
+    font-family: $font-family
+    font-size: $font-size
+    letter-spacing: $letter-spacing
+    background-color: $text-background
+    line-height: $line-height
+    &:hover
+        background-color: $text-background-hover
+        &.hover
+            background-color: $text-background-hover

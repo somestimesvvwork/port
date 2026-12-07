@@ -1,0 +1,21 @@
+@use '../helpers/variables' as *
+
+.projects
+    display: flex
+    position: relative
+    justify-content: center
+    align-items: center
+    flex-direction: column
+    gap: $case-gap
+    width: 100%
+    padding-top: $case-gap
+    padding-bottom: 10px
+    padding-left: $gutter
+    padding-right: $gutter
+    box-sizing: border-box
+
+@media (min-width: $breakpoint-md)
+    .projects
+        gap: $case-gap
+        padding-left: $gutter-md
+        padding-right: $gutter-md
